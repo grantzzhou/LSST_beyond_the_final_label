@@ -1,4 +1,4 @@
-The Jupyter Notebook files and code for the proposed models and model training for paper named Beyond the Final Label: Exploiting the Untapped Potential of Classification Histories in Astronomical Light Curve Analysis. All code and data are in the zip file.
+The Jupyter Notebook files and code for the proposed models and model training for paper named: <i>Beyond the Final Label: Exploiting the Untapped Potential of Classification Histories in Astronomical Light Curve Analysis<i>. 
 
 Purposes and Descriptions for each file:
 1. lstm_atten_w_flux.ipynb: model architecture and traing for the proposed model that combines a recurrent network and attention mechanisms

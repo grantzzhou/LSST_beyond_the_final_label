@@ -1,8 +1,9 @@
-The Jupyter Notebook files and code for the proposed models and model training for paper named: <i>Beyond the Final Label: Exploiting the Untapped Potential of Classification Histories in Astronomical Light Curve Analysis<i>. 
-
-Additional code and data for model evaluation with classical and proposed new metrics will be available soon.
+The Jupyter Notebook files and code for the proposed models and model training for paper named: <b><i>Beyond the Final Label: Exploiting the Untapped Potential of Classification Histories in Astronomical Light Curve Analysis</i></b> (https://doi.org/10.48550/arXiv.2604.23792).
 
 Purposes and Descriptions for each file:
-1. lstm_atten_w_flux.ipynb: model architecture and traing for the proposed model that combines a recurrent network and attention mechanisms
-2. naive_fcn_classifier.ipynb: model architecture and training for the naive model that directly use the final classification PMFs for each object as inputs
-3. utils.py: helper functions for model training
+
+1. ***lstm_atten_w_flux.ipynb***: model architecture and training for the proposed model that combines a recurrent network and attention mechanisms
+2. ***naive_fcn_classifier.ipynb***: model architecture and training for the naive model that directly uses the final classification PMFs for each object as inputs
+3. ***model_evaluation_demo.ipynb***: model evaluation with the Early-Stable Classification Metric on baseline classifier A, with test random seed=0;
+   for model evaluation on the new classifier, one need to train the model and apply the model on sequentially truncated light curves to obtain the full classification histories
+4. ***utils.py***: helper functions for model training and data handling

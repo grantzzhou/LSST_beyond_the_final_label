@@ -9,3 +9,5 @@ Purposes and Descriptions for each file:
 3. ***model_evaluation_demo.ipynb***: model evaluation with the Early-Stable Classification Metric on baseline classifier A, with test random seed=0;
    for model evaluation on the new classifier, one need to train the model and apply the model on sequentially truncated light curves to obtain the full classification histories
 4. ***utils.py***: helper functions for model training and data handling
+
+Due to file size limit, related light curve data can be found at the corresponding Zenodo repository: https://doi.org/10.5281/zenodo.20261776
